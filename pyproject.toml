@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ucp-ap2-mandate-receipt-auditor"
+version = "0.1.0"
+description = "Cross-verifies Universal Commerce Protocol checkout carts against signed AP2 cart and payment mandates to catch SKU, price, tax, currency, and merchant drift"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+ucp-ap2-mandate-receipt-auditor = "ucp_ap2_mandate_receipt_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ucp_ap2_mandate_receipt_auditor*"]
